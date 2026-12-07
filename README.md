@@ -33,7 +33,10 @@ Busco desenvolver soluções eficientes, criativas e orientadas a resultados.
 <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress"/>
 </p>
 
-## 📌 Principais Projetos (Backend / Java)
+## 📌 Principais Projetos
+
+- Cordel — Estante autônoma e descentralizada de livros para o Fediverso (HTML5 + CSS3 + JavaScript ES Modules, zero-build, local-first com IndexedDB)
+[https://github.com/lucasgch/cordel](https://github.com/lucasgch/cordel)
 
 - Board de Tarefas (Java + JavaFX + H2)
 [https://github.com/lucasgch/simple-task-board-manager](https://github.com/lucasgch/simple-task-board-manager)
@@ -112,6 +115,7 @@ Se quiser trocar ideias sobre Java Backend, testes, arquitetura, DevOps ou estud
 ## Meus projetos
 
 <ul>
+  <li><a href="https://github.com/lucasgch/cordel" target="_blank">Cordel — Estante autônoma e descentralizada de livros para o Fediverso (HTML5, CSS3 e JavaScript zero-build)</a></li>
   <li><a href="https://github.com/lucasgch/portfoliodev" target="_blank">Portfolio Dev</a></li>
   <li><a href="https://lucasgch.github.io/devlinks/" target="_blank">Meus links pessoais</a></li>
   <li><a href="https://github.com/lucasgch/desafio-board-dio" target="_blank">Board de Tarefas em Java, H2 e JavaFX</a></li>
